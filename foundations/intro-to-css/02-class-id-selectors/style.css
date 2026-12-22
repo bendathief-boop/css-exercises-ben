@@ -1,1 +1,20 @@
 /* Add CSS Styling */
+.odd {
+    background-color: palevioletred;
+    font-family: Verdana, "DejaVu Sans", Geneva, Tahoma, sans-serif;
+}
+
+#two {
+    color: blue;
+    font-size: 32px;
+}
+
+#three {
+    font-size: 24px;
+}
+
+#four {
+    background-color: lightgreen;
+    font-weight: 700;
+    font-size: 24px;
+}
